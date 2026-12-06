@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T03:40:03+09:00",
+  "fetched_at": "2026-12-06T20:44:41+09:00",
   "apple_models": [
     {
       "name": "iPhone 18 Pro Max",
@@ -182,7 +182,7 @@
       "site": "mobile_mix",
       "name": "iPhone 18 Pro Max",
       "capacity": "256GB",
-      "price_jpy": 230000,
+      "price_jpy": 231000,
       "source_url": "https://mobile-mix.jp/"
     },
     {
@@ -210,7 +210,7 @@
       "site": "mobile_mix",
       "name": "iPhone 18 Pro",
       "capacity": "256GB",
-      "price_jpy": 210500,
+      "price_jpy": 211000,
       "source_url": "https://mobile-mix.jp/"
     },
     {
@@ -371,7 +371,14 @@
       "site": "somurie",
       "name": "iPhone 17 Pro",
       "capacity": "256GB",
-      "price_jpy": 182000,
+      "price_jpy": 181000,
+      "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=3"
+    },
+    {
+      "site": "somurie",
+      "name": "iPhone 17 Pro",
+      "capacity": "512GB",
+      "price_jpy": 213500,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=3"
     },
     {
@@ -383,23 +390,30 @@
     },
     {
       "site": "somurie",
+      "name": "iPhone 17 Pro Max",
+      "capacity": "512GB",
+      "price_jpy": 220000,
+      "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=3"
+    },
+    {
+      "site": "somurie",
       "name": "iPhone 18 Pro",
       "capacity": "256GB",
-      "price_jpy": 210500,
+      "price_jpy": 212000,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
     },
     {
       "site": "somurie",
       "name": "iPhone 18 Pro Max",
       "capacity": "256GB",
-      "price_jpy": 229000,
+      "price_jpy": 231000,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
     },
     {
       "site": "somurie",
       "name": "iPhone 18 Pro",
       "capacity": "512GB",
-      "price_jpy": 244500,
+      "price_jpy": 245000,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
     },
     {
@@ -413,7 +427,7 @@
       "site": "somurie",
       "name": "iPhone 18 Pro",
       "capacity": "1TB",
-      "price_jpy": 302000,
+      "price_jpy": 302500,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
     },
     {
@@ -427,7 +441,7 @@
       "site": "somurie",
       "name": "iPhone 18 Pro",
       "capacity": "2TB",
-      "price_jpy": 386000,
+      "price_jpy": 386500,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
     },
     {
