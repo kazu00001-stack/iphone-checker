@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T12:04:42+09:00",
+  "fetched_at": "2026-12-13T03:01:28+09:00",
   "apple_models": [
     {
       "name": "iPhone 18 Pro Max",
@@ -182,21 +182,21 @@
       "site": "mobile_mix",
       "name": "iPhone 18 Pro Max",
       "capacity": "256GB",
-      "price_jpy": 232300,
+      "price_jpy": 231200,
       "source_url": "https://mobile-mix.jp/"
     },
     {
       "site": "mobile_mix",
       "name": "iPhone 18 Pro Max",
       "capacity": "512GB",
-      "price_jpy": 261100,
+      "price_jpy": 261700,
       "source_url": "https://mobile-mix.jp/"
     },
     {
       "site": "mobile_mix",
       "name": "iPhone 18 Pro Max",
       "capacity": "1TB",
-      "price_jpy": 329800,
+      "price_jpy": 330400,
       "source_url": "https://mobile-mix.jp/"
     },
     {
@@ -210,28 +210,28 @@
       "site": "mobile_mix",
       "name": "iPhone 18 Pro",
       "capacity": "256GB",
-      "price_jpy": 211100,
+      "price_jpy": 210000,
       "source_url": "https://mobile-mix.jp/"
     },
     {
       "site": "mobile_mix",
       "name": "iPhone 18 Pro",
       "capacity": "512GB",
-      "price_jpy": 245100,
+      "price_jpy": 244000,
       "source_url": "https://mobile-mix.jp/"
     },
     {
       "site": "mobile_mix",
       "name": "iPhone 18 Pro",
       "capacity": "1TB",
-      "price_jpy": 302600,
+      "price_jpy": 303500,
       "source_url": "https://mobile-mix.jp/"
     },
     {
       "site": "ichome",
       "name": "iPhone 18 Pro Max",
       "capacity": "256GB",
-      "price_jpy": 231000,
+      "price_jpy": 230500,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
@@ -420,7 +420,7 @@
       "site": "somurie",
       "name": "iPhone 18 Pro Max",
       "capacity": "1TB",
-      "price_jpy": 387500,
+      "price_jpy": 330500,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
     },
     {
