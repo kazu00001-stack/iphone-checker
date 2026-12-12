@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T04:21:07+09:00",
+  "fetched_at": "2026-12-12T12:04:42+09:00",
   "apple_models": [
     {
       "name": "iPhone 18 Pro Max",
@@ -182,21 +182,21 @@
       "site": "mobile_mix",
       "name": "iPhone 18 Pro Max",
       "capacity": "256GB",
-      "price_jpy": 232200,
+      "price_jpy": 232300,
       "source_url": "https://mobile-mix.jp/"
     },
     {
       "site": "mobile_mix",
       "name": "iPhone 18 Pro Max",
       "capacity": "512GB",
-      "price_jpy": 261000,
+      "price_jpy": 261100,
       "source_url": "https://mobile-mix.jp/"
     },
     {
       "site": "mobile_mix",
       "name": "iPhone 18 Pro Max",
       "capacity": "1TB",
-      "price_jpy": 329700,
+      "price_jpy": 329800,
       "source_url": "https://mobile-mix.jp/"
     },
     {
@@ -210,42 +210,42 @@
       "site": "mobile_mix",
       "name": "iPhone 18 Pro",
       "capacity": "256GB",
-      "price_jpy": 211000,
+      "price_jpy": 211100,
       "source_url": "https://mobile-mix.jp/"
     },
     {
       "site": "mobile_mix",
       "name": "iPhone 18 Pro",
       "capacity": "512GB",
-      "price_jpy": 245000,
+      "price_jpy": 245100,
       "source_url": "https://mobile-mix.jp/"
     },
     {
       "site": "mobile_mix",
       "name": "iPhone 18 Pro",
       "capacity": "1TB",
-      "price_jpy": 302500,
+      "price_jpy": 302600,
       "source_url": "https://mobile-mix.jp/"
     },
     {
       "site": "ichome",
       "name": "iPhone 18 Pro Max",
       "capacity": "256GB",
-      "price_jpy": 230000,
+      "price_jpy": 231000,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
       "site": "ichome",
       "name": "iPhone 18 Pro Max",
       "capacity": "512GB",
-      "price_jpy": 261000,
+      "price_jpy": 261100,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
       "site": "ichome",
       "name": "iPhone 18 Pro Max",
       "capacity": "1TB",
-      "price_jpy": 329500,
+      "price_jpy": 329800,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
@@ -259,21 +259,21 @@
       "site": "ichome",
       "name": "iPhone 18 Pro",
       "capacity": "256GB",
-      "price_jpy": 211000,
+      "price_jpy": 211100,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
       "site": "ichome",
       "name": "iPhone 18 Pro",
       "capacity": "512GB",
-      "price_jpy": 245000,
+      "price_jpy": 245100,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
       "site": "ichome",
       "name": "iPhone 18 Pro",
       "capacity": "1TB",
-      "price_jpy": 302500,
+      "price_jpy": 302600,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
@@ -287,7 +287,7 @@
       "site": "ichome",
       "name": "iPhone 17 Pro Max",
       "capacity": "256GB",
-      "price_jpy": 194000,
+      "price_jpy": 196500,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
@@ -315,7 +315,7 @@
       "site": "ichome",
       "name": "iPhone 17 Pro",
       "capacity": "256GB",
-      "price_jpy": 182200,
+      "price_jpy": 178000,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
@@ -336,7 +336,7 @@
       "site": "ichome",
       "name": "iPhone 17",
       "capacity": "256GB",
-      "price_jpy": 140000,
+      "price_jpy": 141000,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
@@ -371,35 +371,35 @@
       "site": "somurie",
       "name": "iPhone 17 Pro",
       "capacity": "256GB",
-      "price_jpy": 182000,
+      "price_jpy": 183000,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=3"
     },
     {
       "site": "somurie",
       "name": "iPhone 17 Pro",
       "capacity": "512GB",
-      "price_jpy": 214800,
+      "price_jpy": 215500,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=3"
     },
     {
       "site": "somurie",
       "name": "iPhone 17 Pro Max",
       "capacity": "256GB",
-      "price_jpy": 197000,
-      "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=3"
-    },
-    {
-      "site": "somurie",
-      "name": "iPhone 17 Pro Max",
-      "capacity": "512GB",
-      "price_jpy": 220200,
+      "price_jpy": 197500,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=3"
     },
     {
       "site": "somurie",
       "name": "iPhone 18 Pro",
+      "capacity": "256GB",
+      "price_jpy": 211000,
+      "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
+    },
+    {
+      "site": "somurie",
+      "name": "iPhone 18 Pro",
       "capacity": "512GB",
-      "price_jpy": 242500,
+      "price_jpy": 243000,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
     },
     {
@@ -420,14 +420,14 @@
       "site": "somurie",
       "name": "iPhone 18 Pro Max",
       "capacity": "1TB",
-      "price_jpy": 330000,
+      "price_jpy": 387500,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
     },
     {
       "site": "somurie",
       "name": "iPhone 18 Pro",
       "capacity": "2TB",
-      "price_jpy": 387500,
+      "price_jpy": 388000,
       "source_url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
     },
     {
