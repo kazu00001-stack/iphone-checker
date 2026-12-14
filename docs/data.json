@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T02:25:15+09:00",
+  "fetched_at": "2026-12-14T10:36:38+09:00",
   "apple_models": [
     {
       "name": "iPhone 18 Pro Max",
@@ -231,7 +231,7 @@
       "site": "ichome",
       "name": "iPhone 18 Pro Max",
       "capacity": "256GB",
-      "price_jpy": 230500,
+      "price_jpy": 229000,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
@@ -245,7 +245,7 @@
       "site": "ichome",
       "name": "iPhone 18 Pro Max",
       "capacity": "1TB",
-      "price_jpy": 329800,
+      "price_jpy": 329000,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
@@ -259,21 +259,21 @@
       "site": "ichome",
       "name": "iPhone 18 Pro",
       "capacity": "256GB",
-      "price_jpy": 211100,
+      "price_jpy": 210000,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
       "site": "ichome",
       "name": "iPhone 18 Pro",
       "capacity": "512GB",
-      "price_jpy": 245100,
+      "price_jpy": 243000,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
       "site": "ichome",
       "name": "iPhone 18 Pro",
       "capacity": "1TB",
-      "price_jpy": 302600,
+      "price_jpy": 302000,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
