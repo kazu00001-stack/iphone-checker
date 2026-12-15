@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T16:20:58+09:00",
+  "fetched_at": "2026-12-16T07:57:56+09:00",
   "apple_models": [
     {
       "name": "iPhone 18 Pro Max",
@@ -217,7 +217,7 @@
       "site": "mobile_mix",
       "name": "iPhone 18 Pro",
       "capacity": "512GB",
-      "price_jpy": 242000,
+      "price_jpy": 240000,
       "source_url": "https://mobile-mix.jp/"
     },
     {
@@ -259,7 +259,7 @@
       "site": "ichome",
       "name": "iPhone 18 Pro",
       "capacity": "256GB",
-      "price_jpy": 207000,
+      "price_jpy": 206000,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
@@ -273,7 +273,7 @@
       "site": "ichome",
       "name": "iPhone 18 Pro",
       "capacity": "1TB",
-      "price_jpy": 303000,
+      "price_jpy": 302000,
       "source_url": "https://www.1-chome.com/mobile"
     },
     {
